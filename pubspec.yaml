@@ -1,0 +1,65 @@
+name: zikr_kurdish
+description: A simple Zikr/Tasbeeh Flutter app with Kurdish and Arabic support.
+publish_to: none
+version: 0.1.0
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State & data persistence
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.0.11
+  
+  # Notifications & audio
+  flutter_local_notifications: ^22.0.1
+  just_audio: ^0.10.5
+  
+  # Localization & internationalization
+  intl: ^0.20.2
+  flutter_localizations:
+    sdk: flutter
+  
+  # Google Fonts for better Arabic support
+  google_fonts: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  # Optional for generating type adapters
+  hive_generator: ^2.0.0
+  build_runner: ^2.3.3
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/lang/
+  
+  fonts:
+    # Arabic fonts from Google Fonts
+    - family: Cairo
+      fonts:
+        - asset: packages/google_fonts/fonts/Cairo-Regular.ttf
+        - asset: packages/google_fonts/fonts/Cairo-Bold.ttf
+          weight: 700
+    
+    - family: Amiri
+      fonts:
+        - asset: packages/google_fonts/fonts/Amiri-Regular.ttf
+        - asset: packages/google_fonts/fonts/Amiri-Bold.ttf
+          weight: 700
+    
+    # English fonts from Google Fonts
+    - family: PlusJakartaSans
+      fonts:
+        - asset: packages/google_fonts/fonts/PlusJakartaSans-Regular.ttf
+        - asset: packages/google_fonts/fonts/PlusJakartaSans-Bold.ttf
+          weight: 700
+        - asset: packages/google_fonts/fonts/PlusJakartaSans-SemiBold.ttf
+          weight: 600
+
